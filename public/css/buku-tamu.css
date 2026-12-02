@@ -1,0 +1,106 @@
+:root{
+  --kertas:#f2f4ef; --putih:#fff; --tinta:#1b2a2f; --redup:#5b6b70; --garis:#d5dcd6;
+  --pinus:#1f5f5b; --pinus-gelap:#164744; --pensil:#e3a82a; --merah:#b3402f; --hijau:#2f7d4f;
+  --radius:10px;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;font-family:"Plus Jakarta Sans",system-ui,-apple-system,"Segoe UI",sans-serif;background:var(--kertas);color:var(--tinta);line-height:1.55}
+a{color:var(--pinus)}
+h1,h2,h3{line-height:1.2;margin:0 0 .5rem}
+h1{font-size:1.75rem;font-weight:800}
+h2{font-size:1.2rem;font-weight:700}
+:focus-visible{outline:3px solid var(--pensil);outline-offset:2px}
+
+/* ---------- Sisi tamu ---------- */
+.publik{display:grid;grid-template-columns:340px 1fr;min-height:100vh}
+.sisi{background:var(--pinus);color:#eaf3f1;padding:2.5rem 2rem;display:flex;flex-direction:column;gap:1.5rem}
+.sisi h1{color:#fff;font-size:1.9rem}
+.sisi p{margin:0;color:#c6dcd9}
+.jam{font-size:2.6rem;font-weight:800;letter-spacing:-.02em;color:#fff;font-variant-numeric:tabular-nums}
+.tanggal{margin-top:-1rem;color:#c6dcd9}
+.sisi .tautan{margin-top:auto;display:flex;flex-direction:column;gap:.5rem}
+.sisi a{color:#fff}
+.utama{padding:2.5rem;max-width:860px;width:100%}
+.panel{background:var(--putih);border:1px solid var(--garis);border-radius:var(--radius);padding:1.5rem}
+.panel+.panel{margin-top:1rem}
+
+/* ---------- Form ---------- */
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:1rem}
+.span2{grid-column:1/-1}
+label{display:block;font-weight:600;font-size:.92rem;margin-bottom:.3rem}
+.bantu{font-weight:400;color:var(--redup);font-size:.85rem}
+input[type=text],input[type=email],input[type=tel],input[type=password],input[type=date],select,textarea{
+  width:100%;padding:.65rem .8rem;border:1.5px solid var(--garis);border-radius:8px;background:#fff;font:inherit;color:inherit}
+input:focus,select:focus,textarea:focus{border-color:var(--pinus);outline:none;box-shadow:0 0 0 3px rgba(31,95,91,.18)}
+textarea{min-height:92px;resize:vertical}
+.hp{position:absolute;left:-9999px;height:0;overflow:hidden}
+.kamera,.ttd{border:1.5px dashed var(--garis);border-radius:var(--radius);background:#fafbf9;padding:.75rem}
+.kamera video,.kamera canvas,.kamera img{width:100%;border-radius:8px;display:block;background:#0e1a1d;aspect-ratio:4/3;object-fit:cover}
+.ttd canvas{width:100%;height:170px;background:#fff;border-radius:8px;border:1px solid var(--garis);touch-action:none;cursor:crosshair}
+.aksi{display:flex;gap:.5rem;margin-top:.6rem;flex-wrap:wrap}
+#pemindai{margin-top:.75rem}
+
+/* ---------- Tombol & lencana ---------- */
+.btn{display:inline-block;border:0;border-radius:8px;padding:.7rem 1.2rem;font:inherit;font-weight:700;cursor:pointer;text-decoration:none;background:var(--pinus);color:#fff}
+.btn:hover{background:var(--pinus-gelap)}
+.btn.kecil{padding:.4rem .75rem;font-size:.85rem}
+.btn.garis{background:transparent;color:var(--pinus);border:1.5px solid var(--pinus)}
+.btn.garis:hover{background:#e6efed}
+.btn.pensil{background:var(--pensil);color:#2a2000}
+.btn.bahaya{background:var(--merah)}
+.btn.lebar{width:100%;padding:.9rem;font-size:1.05rem}
+.lencana{display:inline-block;padding:.15rem .6rem;border-radius:99px;font-size:.78rem;font-weight:700}
+.lencana.tempat{background:#fff1cf;color:#6b4b00}
+.lencana.pulang{background:#dcefe3;color:#1d5a37}
+
+/* ---------- Pesan ---------- */
+.pesan{padding:.8rem 1rem;border-radius:8px;margin-bottom:1rem;font-size:.95rem}
+.pesan.ok{background:#dcefe3;color:#1d5a37}
+.pesan.galat{background:#f7dcd7;color:#7d2a1e}
+.pesan ul{margin:0;padding-left:1.1rem}
+
+/* ---------- Kode tamu ---------- */
+.kode{font-size:2.4rem;font-weight:800;letter-spacing:.18em;font-variant-numeric:tabular-nums;color:var(--pinus)}
+.tengah{text-align:center}
+
+/* ---------- Admin ---------- */
+.bar{display:flex;align-items:center;gap:1.25rem;padding:.8rem 1.5rem;background:var(--pinus);color:#fff;flex-wrap:wrap}
+.bar strong{font-size:1.05rem;margin-right:auto}
+.bar a{color:#dcebe9;text-decoration:none;font-weight:600}
+.bar a:hover,.bar a.aktif{color:#fff;text-decoration:underline;text-underline-offset:5px}
+.bar form{margin:0}
+.bar .btn{background:rgba(255,255,255,.14)}
+.konten{padding:1.5rem;max-width:1200px;margin:0 auto}
+.statistik{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;margin-bottom:1rem}
+.statistik .panel{padding:1rem 1.25rem}
+.statistik b{display:block;font-size:2rem;font-weight:800;line-height:1.1}
+.statistik span{color:var(--redup);font-size:.9rem}
+.dua{display:grid;grid-template-columns:2fr 1fr;gap:1rem}
+.tab{display:flex;gap:.4rem;margin-bottom:.75rem}
+.tab a{padding:.3rem .8rem;border-radius:99px;border:1px solid var(--garis);text-decoration:none;font-size:.88rem;font-weight:600;color:var(--redup)}
+.tab a.aktif{background:var(--pinus);border-color:var(--pinus);color:#fff}
+.tabel-bungkus{overflow-x:auto}
+table{width:100%;border-collapse:collapse;font-size:.92rem}
+th,td{text-align:left;padding:.6rem .7rem;border-bottom:1px solid var(--garis);vertical-align:middle}
+th{font-size:.82rem;color:var(--redup);font-weight:700;background:#f8faf7}
+td img.mini{width:38px;height:38px;border-radius:50%;object-fit:cover;display:block}
+.filter{display:grid;grid-template-columns:2fr 1fr 1fr 1fr auto;gap:.6rem;align-items:end}
+.ekspor{display:flex;gap:.4rem;flex-wrap:wrap;margin:.9rem 0}
+.daftar{list-style:none;margin:0;padding:0}
+.daftar li{display:flex;justify-content:space-between;padding:.45rem 0;border-bottom:1px solid var(--garis)}
+.detail{display:grid;grid-template-columns:260px 1fr;gap:1.25rem}
+.detail img{width:100%;border-radius:8px;border:1px solid var(--garis);background:#fff}
+.pagination{display:flex;gap:.25rem;list-style:none;padding:0;margin:1rem 0 0;flex-wrap:wrap}
+.pagination .page-link,.pagination span{display:block;padding:.35rem .7rem;border:1px solid var(--garis);border-radius:6px;text-decoration:none;font-size:.88rem;background:#fff}
+.pagination .active span{background:var(--pinus);color:#fff;border-color:var(--pinus)}
+.pagination .disabled span{color:#aab4b0}
+
+@media (max-width:860px){
+  .publik{grid-template-columns:1fr}
+  .sisi{padding:1.5rem}
+  .utama{padding:1.25rem}
+  .grid2,.statistik,.dua,.filter,.detail{grid-template-columns:1fr}
+  .statistik{grid-template-columns:1fr 1fr}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
